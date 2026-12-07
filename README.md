@@ -1,6 +1,6 @@
 # Godot 4 Shop & Inventory System (Free Project)
 This MIT-licensed Godot 4.6 demo uses code-drawn geometric placeholders and four shop items.
-The [illustrated Orchard Counter and its 12-item farm market](https://yaotao3000.itch.io/shop-stock-status-icons) are $6.93 during the [eight-system launch sale ($29.90 for all eight)](https://itch.io/s/230500/small-hours-godot-46-systems-launch-sale), through Dec 19 at 16:00 UTC (Dec 20 at 00:00 Beijing time).
+The [illustrated Orchard Counter and its 12-item farm market](https://yaotao3000.itch.io/shop-stock-status-icons) are $2.94 (regularly $4.90) during the [eight-system launch sale ($14.90 for all eight)](https://itch.io/s/230500/small-hours-godot-46-systems-launch-sale), through Dec 19 at 16:00 UTC (Dec 20 at 00:00 Beijing time).
 
 ![Godot gameplay buying both pears, receiving stock, selling a pear and filling an order](docs/demo.gif)
 
