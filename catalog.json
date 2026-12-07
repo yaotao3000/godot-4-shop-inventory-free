@@ -1,0 +1,6 @@
+[
+  {"id": "pear", "label": "Honey pear", "price": 4, "opening_stock": 2, "delivery_size": 2},
+  {"id": "preserve", "label": "Berry preserve", "price": 7, "opening_stock": 3, "delivery_size": 2},
+  {"id": "tulip", "label": "Apricot tulip", "price": 5, "opening_stock": 4, "delivery_size": 2},
+  {"id": "carrot", "label": "Market carrot", "price": 3, "opening_stock": 2, "delivery_size": 2}
+]
